@@ -205,7 +205,7 @@ All the configuration options are housed within the `minecraft_root/config/parti
 Parties has a ton of customization options, ranging from an extensive layout editor to complete control on what features you would like enabled.
 
 
-View the configuration details here!
+View the configuration details [here!](https://github.com/JaydenLyte/Parties/wiki/Configuration)
 
 ---
 
